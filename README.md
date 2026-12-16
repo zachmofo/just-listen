@@ -24,6 +24,7 @@ Listen first. Then write from memory.
 | 15 | The Pilgrims and the Puritans | [PDF](worksheets/american-history/15-pilgrims-and-puritans.pdf) |
 | 16 | Roger Williams and Anne Hutchinson | [PDF](worksheets/american-history/16-roger-williams-anne-hutchinson.pdf) |
 | 17 | Catholic Maryland and Dutch New Amsterdam | [PDF](worksheets/american-history/17-maryland-and-new-amsterdam.pdf) |
+| 18 | The Quakers and William Penn | [PDF](worksheets/american-history/18-quakers-and-william-penn.pdf) |
 
 Direct link pattern (after the PDFs are in the folder):
 
