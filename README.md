@@ -22,6 +22,7 @@ Listen first. Then write from memory.
 | 12 | The Constitution | [PDF](worksheets/american-history/12-constitution.pdf) |
 | 13b | Shays' Rebellion | [PDF](worksheets/american-history/13b-shays-rebellion.pdf) |
 | 15 | The Pilgrims and the Puritans | [PDF](worksheets/american-history/15-pilgrims-and-puritans.pdf) |
+| 16 | Roger Williams and Anne Hutchinson | [PDF](worksheets/american-history/16-roger-williams-anne-hutchinson.pdf) |
 
 Direct link pattern (after the PDFs are in the folder):
 
