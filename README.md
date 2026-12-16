@@ -23,6 +23,7 @@ Listen first. Then write from memory.
 | 13b | Shays' Rebellion | [PDF](worksheets/american-history/13b-shays-rebellion.pdf) |
 | 15 | The Pilgrims and the Puritans | [PDF](worksheets/american-history/15-pilgrims-and-puritans.pdf) |
 | 16 | Roger Williams and Anne Hutchinson | [PDF](worksheets/american-history/16-roger-williams-anne-hutchinson.pdf) |
+| 17 | Catholic Maryland and Dutch New Amsterdam | [PDF](worksheets/american-history/17-maryland-and-new-amsterdam.pdf) |
 
 Direct link pattern (after the PDFs are in the folder):
 
